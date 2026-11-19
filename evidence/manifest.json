@@ -1,0 +1,432 @@
+{
+  "schema": 1,
+  "project": "WASP-12 b: Reproducing a Decaying Orbit",
+  "repository": "https://github.com/Biswajit1999/wasp-12b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance",
+      "bytes": 5704,
+      "sha256": "659b8bdae03cda20732a51f6f84b2e2aa42aaaf810758e2f9c53ece4ab58bc02",
+      "hash_basis": "LF-normalised text",
+      "format": "MD"
+    },
+    {
+      "label": "Leonardi2024 literature timings",
+      "path": "data/leonardi2024_literature_timings.tsv",
+      "role": "Data and provenance",
+      "bytes": 18880,
+      "sha256": "14688a4142526a54d60a9f872f159506f5584befb9d1fa4ce6f6366b24fc2e39",
+      "hash_basis": "LF-normalised text",
+      "format": "TSV",
+      "rows": 415,
+      "columns": 1,
+      "headers": [
+        "#"
+      ],
+      "preview": [
+        [
+          "#   VizieR Astronomical Server vizier.cds.unistra.fr"
+        ],
+        [
+          "#    Date: 2026-10-04T02:05:17 [V7.6]"
+        ],
+        [
+          "#   In case of problem, please report to:",
+          "cds-question@unistra.fr"
+        ],
+        [
+          "#"
+        ]
+      ]
+    },
+    {
+      "label": "Published transit occultation times",
+      "path": "data/published_transit_occultation_times.csv",
+      "role": "Data and provenance",
+      "bytes": 4912,
+      "sha256": "256924da97037ed037b3cf327ee7206d9099382d6ab215dff134c09c4351f3a1",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 158,
+      "columns": 4,
+      "headers": [
+        "event_type",
+        "mid_time_bjd_tdb",
+        "mid_time_error_days",
+        "epoch"
+      ],
+      "preview": [
+        [
+          "tra",
+          "2454515.52496",
+          "0.00043",
+          "-1640"
+        ],
+        [
+          "occ",
+          "2454769.28190",
+          "0.00080",
+          "-1408"
+        ],
+        [
+          "occ",
+          "2454773.64810",
+          "0.00060",
+          "-1404"
+        ],
+        [
+          "tra",
+          "2454836.40340",
+          "0.00028",
+          "-1346"
+        ]
+      ]
+    },
+    {
+      "label": "System parameters",
+      "path": "data/system_parameters.csv",
+      "role": "Data and provenance",
+      "bytes": 498,
+      "sha256": "46beb04113d6cb3a6df7d16d5f9345c79af05fbddf14c7d10ac9ee248236005f",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 1,
+      "columns": 21,
+      "headers": [
+        "pl_name",
+        "hostname",
+        "ra",
+        "dec",
+        "pl_orbper",
+        "pl_tranmid",
+        "pl_trandur"
+      ],
+      "preview": [
+        [
+          "WASP-12 b",
+          "WASP-12",
+          "97.636645",
+          "29.6722662",
+          "1.091418901",
+          "2457607.519305",
+          "3.001"
+        ]
+      ]
+    },
+    {
+      "label": "Tess2019357164649 s0020 0000000086396382 0165 s lc",
+      "path": "data/tess2019357164649-s0020-0000000086396382-0165-s_lc.fits",
+      "role": "Data and provenance",
+      "bytes": 1926720,
+      "sha256": "497b2e27ffc8f6a2f1c76b388d7a5f4943ecd4e48b89c3882e7d014be91857b7",
+      "hash_basis": "exact bytes",
+      "format": "FITS"
+    },
+    {
+      "label": "Tess2021258175143 s0043 0000000086396382 0214 s lc",
+      "path": "data/tess2021258175143-s0043-0000000086396382-0214-s_lc.fits",
+      "role": "Data and provenance",
+      "bytes": 1811520,
+      "sha256": "e3d5c6f76884014ec1dec1eb60f04eaf734330a7abd8eef99141f49df03b2493",
+      "hash_basis": "exact bytes",
+      "format": "FITS"
+    },
+    {
+      "label": "Tess2021284114741 s0044 0000000086396382 0215 s lc",
+      "path": "data/tess2021284114741-s0044-0000000086396382-0215-s_lc.fits",
+      "role": "Data and provenance",
+      "bytes": 1776960,
+      "sha256": "fab2038adf1134d3d5069c2dc5e01f2bcd17a7d524629edb669118a11b204e0a",
+      "hash_basis": "exact bytes",
+      "format": "FITS"
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 1160,
+      "sha256": "5a5033f266cf7c2cdd06dd829c82d5ca8f3a4b4edc618ba14eeba0154fedc3cf",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 36,
+      "columns": 3,
+      "headers": [
+        "quantity",
+        "value",
+        "unit"
+      ],
+      "preview": [
+        [
+          "sector",
+          "20",
+          "TESS sector"
+        ],
+        [
+          "period_days",
+          "1.091418901",
+          "days; NASA Exoplanet Archive"
+        ],
+        [
+          "published_duration_hours",
+          "3.001",
+          "hours; NASA Exoplanet Archive"
+        ],
+        [
+          "a_over_rstar",
+          "2.97736615385",
+          "fixed from saved a and stellar radius"
+        ]
+      ]
+    },
+    {
+      "label": "Timing source sensitivity",
+      "path": "figures/timing_source_sensitivity.csv",
+      "role": "Tables and numerical results",
+      "bytes": 1373,
+      "sha256": "9cdab031bf035ddabaa5dcf1f433f59c95a27918b72b8e5ca29a33aea272e056",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 14,
+      "columns": 7,
+      "headers": [
+        "excluded_source",
+        "excluded_rows",
+        "retained_rows",
+        "period_dot_ms_per_year",
+        "formal_error_ms_per_year",
+        "scatter_scaled_error_ms_per_year",
+        "delta_bic_linear_minus_quadratic"
+      ],
+      "preview": [
+        [
+          "B19",
+          "90",
+          "289",
+          "-30.346305640036405",
+          "0.7942570640618402",
+          "1.101503555058203",
+          "1454.1170099954893"
+        ],
+        [
+          "B22",
+          "5",
+          "374",
+          "-31.331839097661902",
+          "0.7631336274976261",
+          "1.0958051978536016",
+          "1679.7393367204345"
+        ],
+        [
+          "C17",
+          "24",
+          "355",
+          "-31.523982021604215",
+          "0.7848937162227961",
+          "1.1342446473615013",
+          "1607.224796872848"
+        ],
+        [
+          "ETD",
+          "28",
+          "351",
+          "-30.775185211103896",
+          "0.76923011914027",
+          "0.9916358101575607",
+          "1594.766515559006"
+        ]
+      ]
+    },
+    {
+      "label": "Individual transit timings",
+      "path": "figures/individual_transit_timings.csv",
+      "role": "Tables and numerical results",
+      "bytes": 16995,
+      "sha256": "4a2c5728befa662bef6c26c87544c50fbfb92beedc84904b5368b5e1d1dbcd58",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 119,
+      "columns": 11,
+      "headers": [
+        "sector",
+        "epoch",
+        "predicted_bjd",
+        "measured_bjd",
+        "oc_seconds",
+        "timing_error_seconds",
+        "n_points"
+      ],
+      "preview": [
+        [
+          "20",
+          "1132",
+          "2458843.005500932",
+          "2458843.004760093",
+          "-64.00848795859402",
+          "90.21106169391668",
+          "318"
+        ],
+        [
+          "20",
+          "1133",
+          "2458844.096919833",
+          "2458844.096657926",
+          "-22.628762867543678",
+          "94.60820570587902",
+          "322"
+        ],
+        [
+          "20",
+          "1134",
+          "2458845.188338734",
+          "2458845.187921756",
+          "-36.026924710341106",
+          "103.20718011016943",
+          "323"
+        ],
+        [
+          "20",
+          "1135",
+          "2458846.279757635",
+          "2458846.2796761",
+          "-7.044675683223042",
+          "90.25199945358266",
+          "324"
+        ]
+      ]
+    },
+    {
+      "label": "Multisector statistics",
+      "path": "figures/multisector_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 1210,
+      "sha256": "b799dcfca1d968ba4c1461ee749d15059aff35ec081cd3193506cb57e978cc14",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+        "sector",
+        "filename",
+        "transit_events",
+        "n_points",
+        "transit_supported",
+        "delta_bic",
+        "timing_shift_hours"
+      ],
+      "preview": [
+        [
+          "20",
+          "tess2019357164649-s0020-0000000086396382-0165-s_lc.fits",
+          "22",
+          "11385",
+          "True",
+          "17135.9545",
+          "-0.01081096731"
+        ],
+        [
+          "43",
+          "tess2021258175143-s0043-0000000086396382-0214-s_lc.fits",
+          "21",
+          "10674",
+          "True",
+          "69562.46605",
+          "-0.04089743865"
+        ],
+        [
+          "44",
+          "tess2021284114741-s0044-0000000086396382-0215-s_lc.fits",
+          "21",
+          "10858",
+          "True",
+          "70408.3778",
+          "-0.04438963273"
+        ],
+        [
+          "45",
+          "tess2021310001228-s0045-0000000086396382-0216-s_lc.fits",
+          "22",
+          "11169",
+          "True",
+          "74475.84028",
+          "-0.03663817813"
+        ]
+      ]
+    },
+    {
+      "label": "Orbital decay statistics",
+      "path": "figures/orbital_decay_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 1875,
+      "sha256": "f65878e747c706e411e90244562eefc58d04f831d244c7ea31c5541ed09582d0",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 32,
+      "columns": 3,
+      "headers": [
+        "quantity",
+        "value",
+        "unit"
+      ],
+      "preview": [
+        [
+          "events_fitted",
+          "119",
+          "count"
+        ],
+        [
+          "events_supported",
+          "119",
+          "count; individual Delta BIC >= 10"
+        ],
+        [
+          "center_epoch",
+          "1852",
+          "integer epoch used for conditioning"
+        ],
+        [
+          "tess_only_linear_bic",
+          "104.255823211",
+          ""
+        ]
+      ]
+    },
+    {
+      "label": "Wasp12b timing sensitivity",
+      "path": "figures/wasp12b_timing_sensitivity.png",
+      "role": "Figures",
+      "bytes": 113571,
+      "sha256": "6f81a6777c8c6df90bc0cd64ce63f00f0118631dd2a970291efd41e85d2823db",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Wasp12b depth consistency",
+      "path": "figures/wasp12b_depth_consistency.png",
+      "role": "Figures",
+      "bytes": 68900,
+      "sha256": "f2df245588ae2bc672f6805a8d50fd426ba75b4a725ad7b62d13caa1e483b032",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Wasp12b multisector transits",
+      "path": "figures/wasp12b_multisector_transits.png",
+      "role": "Figures",
+      "bytes": 332944,
+      "sha256": "106b691f75490c827a8ce95ba418aef60408bf8097baddc0b724ff3675667b3b",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Wasp12b noise diagnostics",
+      "path": "figures/wasp12b_noise_diagnostics.png",
+      "role": "Figures",
+      "bytes": 228893,
+      "sha256": "7840808722bd86cdebaeacb5f3feeadd091d657962603d8460e43d1ffdb0d9d0",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    }
+  ]
+}

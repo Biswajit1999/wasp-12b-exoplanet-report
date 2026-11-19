@@ -1,0 +1,86 @@
+{
+  "project": "WASP-12 b: Reproducing a Decaying Orbit",
+  "repository": "https://github.com/Biswajit1999/wasp-12b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Leonardi2024 literature timings",
+      "path": "data/leonardi2024_literature_timings.tsv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Published transit occultation times",
+      "path": "data/published_transit_occultation_times.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "System parameters",
+      "path": "data/system_parameters.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Tess2019357164649 s0020 0000000086396382 0165 s lc",
+      "path": "data/tess2019357164649-s0020-0000000086396382-0165-s_lc.fits",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Tess2021258175143 s0043 0000000086396382 0214 s lc",
+      "path": "data/tess2021258175143-s0043-0000000086396382-0214-s_lc.fits",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Tess2021284114741 s0044 0000000086396382 0215 s lc",
+      "path": "data/tess2021284114741-s0044-0000000086396382-0215-s_lc.fits",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Timing source sensitivity",
+      "path": "figures/timing_source_sensitivity.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Individual transit timings",
+      "path": "figures/individual_transit_timings.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Multisector statistics",
+      "path": "figures/multisector_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Orbital decay statistics",
+      "path": "figures/orbital_decay_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Wasp12b timing sensitivity",
+      "path": "figures/wasp12b_timing_sensitivity.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Wasp12b depth consistency",
+      "path": "figures/wasp12b_depth_consistency.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Wasp12b multisector transits",
+      "path": "figures/wasp12b_multisector_transits.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Wasp12b noise diagnostics",
+      "path": "figures/wasp12b_noise_diagnostics.png",
+      "role": "Figures"
+    }
+  ]
+}
