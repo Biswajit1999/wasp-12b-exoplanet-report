@@ -19,4 +19,5 @@ jobs:
       - run: python scripts/analyze_transit.py
       - run: python scripts/analyze_multisector.py
       - run: python scripts/analyze_orbital_decay.py
+      - run: node scripts/verify_observational_audit.cjs
       - run: pytest tests/ -v
